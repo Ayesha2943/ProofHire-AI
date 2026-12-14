@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+scikit-learn
+pandas
+requests
+streamlit
+pytest
+httpx
+# Optional, large download. Install, then set USE_EMBEDDINGS=1
+# sentence-transformers
